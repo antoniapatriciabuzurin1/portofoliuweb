@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="ro">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Portofoliul Meu</title>
+
+        <link rel="stylesheet" href="style.css">
+        <script src="script.js" defer></script>
+    </head>
+    <body>
+
+        <header>
+            <h1>Portofoliul Meu</h1>
+        </header>
+
+        <section class="profil">
+            <img src="imagini/Antonia.jpeg" alt="Poza Profil">
+
+            <h2>Buzurin Antonia Patricia</h2>
+
+            <h3>Student | HTML | CSS | JavaScript</h3>
+
+            <p>
+                Sunt student pasionat de dezvoltare web si programare.
+                Imi place sa creez aplicatii si site-uri moderne.
+            </p>
+        </section>
+
+        <section class="experienta">
+            <h2>Experienta</h2>
+
+            <div class="card">
+                <h3>Fara experienta profesionala momentan</h3>
+                <p>Student in proces de dezvoltare a competentelor IT.</p>
+            </div>
+        </section>
+
+        <section class="educatie">
+            <h2>Educatie</h2>
+
+            <div class="card">
+                <h3>Inginerie</h3>
+                <p>Universitatea Lucian Blaga Sibiu</p>
+                <p>2024 - Prezent</p>
+            </div>
+
+            <div class="card">
+                <h3>Colegiul National Gheorghe Lazar Sibiu</h3>
+                <p>Stiinte ale naturii bilingv engleza</p>
+                <p>2021 - 2024</p>
+            </div>
+        </section>
+
+        <section class="portofoliu">
+            <h2>Proiectele Mele GitHub</h2>
+
+            <input
+            type="text"
+            id="searchInput"
+            placeholder="Cauta proiecte..."
+            >
+
+            <p id="loading">Se incarca proiectele...</p>
+
+            <p id="error"></p>
+
+            <div id="projects" class="projects-grid"></div>
+
+            <button id="loadMoreBtn">
+                Load More
+            </button>
+        </section>
+
+    </body>
+</html>
